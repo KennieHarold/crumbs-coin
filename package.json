@@ -9,9 +9,9 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "next": "15.1.6",
-    "react": "19.0.0",
-    "react-dom": "19.0.0",
+    "next": "16.2.4",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
     "bcryptjs": "^2.4.3",
     "jose": "^5.9.6",
     "qrcode": "^1.5.4",
@@ -21,8 +21,8 @@
   },
   "devDependencies": {
     "@types/node": "^22.10.5",
-    "@types/react": "^19.0.2",
-    "@types/react-dom": "^19.0.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
     "@types/bcryptjs": "^2.4.6",
     "@types/qrcode": "^1.5.5",
     "typescript": "^5.7.2",
